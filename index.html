@@ -1,0 +1,2286 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vocalis AI SaaS B2B | Convertissez +25% de vos Trials en Clients Payants</title>
+    <meta name="description" content="Automatisez vos appels SaaS B2B avec Vocalis AI : activation trials, qualification MQL, upsell, anti-churn. +25% conversion trial-to-paid, 8x ROI.">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Vocalis AI | Agent Vocal IA pour le SaaS B2B">
+    <meta property="og:description" content="Convertissez +25% de vos trials en clients payants grace a l'IA vocale. Qualification BANT, activation trials, upsell automatise.">
+    <meta property="og:type" content="website">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&#x1F680;</text></svg>">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* ============================================
+           RESET & BASE
+           ============================================ */
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --bg-primary: #0A0A0F;
+            --bg-secondary: #12121A;
+            --bg-card: rgba(255, 255, 255, 0.03);
+            --border-card: rgba(255, 255, 255, 0.08);
+            --accent-violet: #6C5CE7;
+            --accent-cyan: #00D2FF;
+            --accent-green: #00E88F;
+            --accent-red: #FF4757;
+            --accent-orange: #FF6B35;
+            --accent-gold: #F0C27F;
+            --text-primary: #FFFFFF;
+            --text-secondary: #A0A0B0;
+            --text-muted: #6B6B80;
+            --gradient-main: linear-gradient(135deg, #1B3A6B, #00D2FF);
+            --gradient-warm: linear-gradient(135deg, #F0C27F, #FC5C7D);
+            --gradient-insurance: linear-gradient(135deg, #0F2027, #203A43, #2C5364);
+            --font-heading: 'Space Grotesk', 'Inter', sans-serif;
+            --font-body: 'Inter', sans-serif;
+            --max-width: 1200px;
+            --radius: 16px;
+            --radius-sm: 8px;
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        html {
+            scroll-behavior: smooth;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        a { text-decoration: none; color: inherit; }
+        img { max-width: 100%; display: block; }
+
+        /* ============================================
+           UTILITY CLASSES
+           ============================================ */
+        .container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .gradient-text {
+            background: var(--gradient-main);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .gradient-text-warm {
+            background: var(--gradient-warm);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .gradient-text-gold {
+            background: linear-gradient(135deg, #F0C27F, #FC5C7D);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .section {
+            padding: 100px 0;
+            position: relative;
+        }
+
+        .section-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 20px;
+            background: rgba(27, 58, 107, 0.2);
+            border: 1px solid rgba(0, 210, 255, 0.3);
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--accent-cyan);
+            margin-bottom: 24px;
+        }
+
+        .section-title {
+            font-family: var(--font-heading);
+            font-size: clamp(32px, 5vw, 48px);
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .section-subtitle {
+            font-size: 18px;
+            color: var(--text-secondary);
+            max-width: 600px;
+            line-height: 1.7;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 64px;
+        }
+
+        .section-header .section-subtitle {
+            margin: 0 auto;
+        }
+
+        /* ============================================
+           BUTTONS
+           ============================================ */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 16px 32px;
+            border-radius: var(--radius-sm);
+            font-family: var(--font-body);
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            border: none;
+            transition: var(--transition);
+            white-space: nowrap;
+        }
+
+        .btn-primary {
+            background: var(--gradient-main);
+            color: white;
+            box-shadow: 0 4px 24px rgba(27, 58, 107, 0.4);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 32px rgba(0, 210, 255, 0.4);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--text-primary);
+            border: 1px solid var(--border-card);
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--accent-cyan);
+            background: rgba(0, 210, 255, 0.1);
+        }
+
+        .btn-large {
+            padding: 20px 40px;
+            font-size: 18px;
+            border-radius: 12px;
+        }
+
+        /* ============================================
+           GLASS CARD
+           ============================================ */
+        .glass-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-card);
+            border-radius: var(--radius);
+            padding: 32px;
+            backdrop-filter: blur(20px);
+            transition: var(--transition);
+        }
+
+        .glass-card:hover {
+            border-color: rgba(0, 210, 255, 0.3);
+            transform: translateY(-4px);
+            box-shadow: 0 8px 32px rgba(0, 210, 255, 0.1);
+        }
+
+        /* ============================================
+           ANIMATED BACKGROUND
+           ============================================ */
+        .bg-grid {
+            position: fixed;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            z-index: -1;
+            opacity: 0.03;
+            background-image:
+                linear-gradient(rgba(255,255,255,0.1) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255,255,255,0.1) 1px, transparent 1px);
+            background-size: 60px 60px;
+        }
+
+        .glow-orb {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(80px);
+            opacity: 0.15;
+            pointer-events: none;
+        }
+
+        .glow-orb-blue { background: #1B3A6B; width: 400px; height: 400px; }
+        .glow-orb-cyan { background: var(--accent-cyan); width: 300px; height: 300px; }
+
+        /* ============================================
+           NAVBAR
+           ============================================ */
+        .navbar {
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            z-index: 1000;
+            padding: 16px 0;
+            background: rgba(10, 10, 15, 0.8);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--border-card);
+            transition: var(--transition);
+        }
+
+        .navbar .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .navbar-logo { display: flex; flex-direction: column; }
+        .navbar-logo-main { font-family: var(--font-heading); font-size: 20px; font-weight: 700; }
+        .navbar-logo-sub { font-size: 11px; color: var(--text-muted); letter-spacing: 0.5px; }
+
+        .navbar-links {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+            list-style: none;
+        }
+
+        .navbar-links a {
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--text-secondary);
+            transition: var(--transition);
+        }
+
+        .navbar-links a:hover { color: var(--text-primary); }
+
+        .navbar-cta { display: flex; align-items: center; gap: 16px; }
+        .navbar-cta .btn { padding: 10px 24px; font-size: 14px; }
+
+        .mobile-toggle {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 8px;
+        }
+
+        .mobile-toggle span {
+            width: 24px; height: 2px;
+            background: var(--text-primary);
+            border-radius: 2px;
+            transition: var(--transition);
+        }
+
+        /* ============================================
+           HERO SECTION
+           ============================================ */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding-top: 120px;
+            padding-bottom: 80px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero .glow-orb-blue { top: -100px; right: -200px; }
+        .hero .glow-orb-cyan { bottom: -100px; left: -150px; }
+        .hero .container { position: relative; z-index: 1; }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 20px;
+            background: rgba(27, 58, 107, 0.2);
+            border: 1px solid rgba(0, 210, 255, 0.3);
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--accent-cyan);
+            margin-bottom: 32px;
+            animation: fadeInDown 0.6s ease;
+        }
+
+        .hero-badge .pulse-dot {
+            width: 8px; height: 8px;
+            background: var(--accent-green);
+            border-radius: 50%;
+            animation: pulse 2s infinite;
+        }
+
+        .hero h1 {
+            font-family: var(--font-heading);
+            font-size: clamp(36px, 6vw, 64px);
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 24px;
+            animation: fadeInUp 0.6s ease 0.1s both;
+        }
+
+        .hero-description {
+            font-size: clamp(16px, 2vw, 20px);
+            color: var(--text-secondary);
+            line-height: 1.7;
+            margin-bottom: 40px;
+            animation: fadeInUp 0.6s ease 0.2s both;
+        }
+
+        .hero-cta {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+            margin-bottom: 48px;
+            animation: fadeInUp 0.6s ease 0.3s both;
+            flex-wrap: wrap;
+        }
+
+        .hero-stats {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 40px;
+            margin-bottom: 48px;
+            animation: fadeInUp 0.6s ease 0.4s both;
+            flex-wrap: wrap;
+        }
+
+        .hero-stat {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 15px;
+            color: var(--text-secondary);
+        }
+
+        .hero-stat .check { color: var(--accent-green); font-weight: 700; }
+
+        /* KPI Cards Hero */
+        .hero-kpis {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            max-width: 700px;
+            margin: 0 auto 40px;
+            animation: fadeInUp 0.6s ease 0.5s both;
+        }
+
+        .hero-kpi {
+            background: rgba(27, 58, 107, 0.15);
+            border: 1px solid rgba(0, 210, 255, 0.2);
+            border-radius: var(--radius);
+            padding: 24px 16px;
+            text-align: center;
+        }
+
+        .hero-kpi-number {
+            font-family: var(--font-heading);
+            font-size: 36px;
+            font-weight: 800;
+            line-height: 1;
+            margin-bottom: 8px;
+        }
+
+        .hero-kpi-label {
+            font-size: 13px;
+            color: var(--text-secondary);
+            line-height: 1.4;
+        }
+
+        .hero-trust {
+            font-size: 14px;
+            color: var(--text-muted);
+            animation: fadeInUp 0.6s ease 0.6s both;
+        }
+
+        /* ============================================
+           PROBLEMS SECTION
+           ============================================ */
+        .problems { background: var(--bg-secondary); }
+
+        .problems-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .problem-card { text-align: center; padding: 40px 24px; }
+
+        .problem-card .icon { font-size: 48px; margin-bottom: 20px; }
+
+        .problem-card h3 {
+            font-family: var(--font-heading);
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: var(--accent-red);
+        }
+
+        .problem-card p {
+            font-size: 15px;
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+
+        /* ============================================
+           BEFORE/AFTER COMPARISON
+           ============================================ */
+        .before-after {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 32px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .before-card, .after-card {
+            border-radius: var(--radius);
+            padding: 36px;
+        }
+
+        .before-card {
+            background: rgba(255, 71, 87, 0.05);
+            border: 1px solid rgba(255, 71, 87, 0.2);
+        }
+
+        .after-card {
+            background: rgba(0, 232, 143, 0.05);
+            border: 1px solid rgba(0, 232, 143, 0.2);
+        }
+
+        .before-card h3 {
+            color: var(--accent-red);
+            font-family: var(--font-heading);
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .after-card h3 {
+            color: var(--accent-green);
+            font-family: var(--font-heading);
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .ba-list {
+            list-style: none;
+        }
+
+        .ba-list li {
+            padding: 10px 0;
+            font-size: 15px;
+            color: var(--text-secondary);
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            line-height: 1.5;
+        }
+
+        .ba-list li .ba-icon {
+            flex-shrink: 0;
+            font-size: 16px;
+            margin-top: 2px;
+        }
+
+        /* ============================================
+           FEATURES
+           ============================================ */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+        }
+
+        .feature-card { padding: 36px; }
+
+        .feature-card .icon-wrapper {
+            width: 56px; height: 56px;
+            background: rgba(27, 58, 107, 0.2);
+            border: 1px solid rgba(0, 210, 255, 0.2);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+
+        .feature-card h3 {
+            font-family: var(--font-heading);
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .feature-card p {
+            font-size: 15px;
+            color: var(--text-secondary);
+            line-height: 1.7;
+        }
+
+        /* ============================================
+           CASE STUDIES
+           ============================================ */
+        .case-study-block {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .case-study-card {
+            padding: 36px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .case-study-card::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            height: 4px;
+            background: var(--gradient-main);
+        }
+
+        .case-study-card h3 {
+            font-family: var(--font-heading);
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+
+        .case-study-card p {
+            font-size: 15px;
+            color: var(--text-secondary);
+            line-height: 1.7;
+            margin-bottom: 12px;
+        }
+
+        .case-study-card .case-source {
+            font-size: 13px;
+            color: var(--text-muted);
+            font-style: italic;
+            padding-top: 12px;
+            border-top: 1px solid var(--border-card);
+        }
+
+        .case-study-card .case-source strong {
+            color: var(--accent-cyan);
+        }
+
+        .case-results {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        .case-result {
+            background: rgba(27, 58, 107, 0.15);
+            border-radius: 8px;
+            padding: 12px;
+            text-align: center;
+        }
+
+        .case-result-value {
+            font-family: var(--font-heading);
+            font-size: 22px;
+            font-weight: 800;
+            color: var(--accent-green);
+        }
+
+        .case-result-label {
+            font-size: 11px;
+            color: var(--text-muted);
+            margin-top: 2px;
+        }
+
+        /* ============================================
+           STATS / RESULTS
+           ============================================ */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+            margin-bottom: 48px;
+        }
+
+        .stat-card {
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .stat-number {
+            font-family: var(--font-heading);
+            font-size: clamp(40px, 5vw, 56px);
+            font-weight: 800;
+            line-height: 1;
+            margin-bottom: 8px;
+        }
+
+        .stat-label {
+            font-size: 14px;
+            color: var(--text-secondary);
+            line-height: 1.4;
+        }
+
+        /* ============================================
+           REFERENCES / SOCIAL PROOF
+           ============================================ */
+        .ref-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+            margin-bottom: 48px;
+        }
+
+        .ref-card {
+            padding: 28px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .ref-card:hover {
+            border-color: rgba(0, 210, 255, 0.4);
+        }
+
+        .ref-source {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        .ref-logo {
+            width: 44px;
+            height: 44px;
+            background: var(--gradient-main);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--font-heading);
+            font-size: 18px;
+            font-weight: 800;
+            color: white;
+            flex-shrink: 0;
+        }
+
+        .ref-source-name {
+            font-family: var(--font-heading);
+            font-size: 16px;
+            font-weight: 700;
+        }
+
+        .ref-source-type {
+            font-size: 12px;
+            color: var(--text-muted);
+        }
+
+        .ref-stat {
+            font-family: var(--font-heading);
+            font-size: 42px;
+            font-weight: 800;
+            background: var(--gradient-main);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            line-height: 1;
+            margin-bottom: 8px;
+        }
+
+        .ref-stat-label {
+            font-size: 15px;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+
+        .ref-detail {
+            font-size: 13px;
+            color: var(--text-secondary);
+            line-height: 1.6;
+            margin-bottom: 16px;
+            flex-grow: 1;
+        }
+
+        .ref-detail strong {
+            color: var(--accent-cyan);
+        }
+
+        /* ============================================
+           ROI CALCULATOR
+           ============================================ */
+        .roi-section {
+            background: var(--bg-secondary);
+        }
+
+        .roi-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 32px;
+            max-width: 900px;
+            margin: 0 auto 40px;
+        }
+
+        .roi-card {
+            padding: 36px;
+            border-radius: var(--radius);
+        }
+
+        .roi-card.before {
+            background: rgba(255, 71, 87, 0.05);
+            border: 1px solid rgba(255, 71, 87, 0.15);
+        }
+
+        .roi-card.after {
+            background: rgba(0, 232, 143, 0.05);
+            border: 1px solid rgba(0, 232, 143, 0.15);
+        }
+
+        .roi-card h3 {
+            font-family: var(--font-heading);
+            font-size: 16px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .roi-card.before h3 { color: var(--accent-red); }
+        .roi-card.after h3 { color: var(--accent-green); }
+
+        .roi-line {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            font-size: 14px;
+        }
+
+        .roi-line:last-child { border-bottom: none; }
+
+        .roi-line-label { color: var(--text-secondary); }
+
+        .roi-line-value { font-weight: 700; }
+
+        .roi-highlight {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 16px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .roi-highlight-card {
+            background: rgba(27, 58, 107, 0.15);
+            border: 1px solid rgba(0, 210, 255, 0.15);
+            border-radius: var(--radius);
+            padding: 24px;
+            text-align: center;
+        }
+
+        .roi-highlight-number {
+            font-family: var(--font-heading);
+            font-size: 32px;
+            font-weight: 800;
+            margin-bottom: 4px;
+        }
+
+        .roi-highlight-label {
+            font-size: 12px;
+            color: var(--text-secondary);
+            line-height: 1.4;
+        }
+
+        /* ============================================
+           PRICING
+           ============================================ */
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+            max-width: 700px;
+            margin: 0 auto;
+            align-items: start;
+        }
+
+        .pricing-card {
+            padding: 40px 32px;
+            text-align: center;
+            position: relative;
+        }
+
+        .pricing-card.featured {
+            border-color: var(--accent-cyan);
+            transform: scale(1.05);
+            box-shadow: 0 0 60px rgba(0, 210, 255, 0.1);
+        }
+
+        .pricing-card.featured::before {
+            content: 'RECOMMANDE';
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--gradient-main);
+            padding: 6px 20px;
+            border-radius: 50px;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .pricing-card .plan-name {
+            font-family: var(--font-heading);
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: var(--text-secondary);
+        }
+
+        .pricing-card .plan-price {
+            font-family: var(--font-heading);
+            font-size: 48px;
+            font-weight: 800;
+            margin-bottom: 4px;
+        }
+
+        .pricing-card .plan-period {
+            font-size: 14px;
+            color: var(--text-muted);
+            margin-bottom: 32px;
+        }
+
+        .pricing-card .plan-features {
+            list-style: none;
+            text-align: left;
+            margin-bottom: 32px;
+        }
+
+        .pricing-card .plan-features li {
+            padding: 8px 0;
+            font-size: 15px;
+            color: var(--text-secondary);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .pricing-card .plan-features li .check-icon {
+            color: var(--accent-green);
+            font-weight: 700;
+        }
+
+        .pricing-card .btn { width: 100%; }
+
+        .pricing-note {
+            text-align: center;
+            margin-top: 32px;
+            font-size: 15px;
+            color: var(--text-muted);
+        }
+
+        .pricing-note strong { color: var(--accent-cyan); }
+
+        /* ============================================
+           TIMELINE DEPLOYMENT
+           ============================================ */
+        .timeline {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            top: 28px;
+            left: 40px;
+            right: 40px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--accent-cyan), var(--accent-green));
+            opacity: 0.3;
+        }
+
+        .timeline-step {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            width: 120px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .timeline-dot {
+            width: 56px;
+            height: 56px;
+            background: var(--gradient-main);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--font-heading);
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .timeline-dot.done {
+            background: var(--accent-green);
+        }
+
+        .timeline-day {
+            font-family: var(--font-heading);
+            font-size: 14px;
+            font-weight: 700;
+            color: var(--accent-cyan);
+            margin-bottom: 4px;
+        }
+
+        .timeline-label {
+            font-size: 12px;
+            color: var(--text-secondary);
+            line-height: 1.4;
+        }
+
+        /* ============================================
+           COMPARISON TABLE
+           ============================================ */
+        .comparison { background: var(--bg-secondary); }
+
+        .comparison-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+            border-radius: var(--radius);
+            overflow: hidden;
+        }
+
+        .comparison-table th,
+        .comparison-table td {
+            padding: 18px 24px;
+            text-align: left;
+            border-bottom: 1px solid var(--border-card);
+        }
+
+        .comparison-table thead th {
+            background: rgba(255, 255, 255, 0.03);
+            font-family: var(--font-heading);
+            font-size: 16px;
+            font-weight: 700;
+        }
+
+        .comparison-table thead th:last-child {
+            background: rgba(27, 58, 107, 0.15);
+            border-bottom: 2px solid var(--accent-cyan);
+        }
+
+        .comparison-table tbody td:first-child {
+            font-weight: 600;
+            color: var(--text-secondary);
+        }
+
+        .comparison-table tbody td:nth-child(2) { color: var(--text-muted); }
+
+        .comparison-table tbody td:last-child {
+            background: rgba(27, 58, 107, 0.05);
+            color: var(--text-primary);
+            font-weight: 500;
+        }
+
+        .comparison-table tr:last-child td { border-bottom: none; }
+
+        .table-wrapper {
+            background: var(--bg-card);
+            border: 1px solid var(--border-card);
+            border-radius: var(--radius);
+            overflow: hidden;
+        }
+
+        /* ============================================
+           FAQ
+           ============================================ */
+        .faq { background: var(--bg-secondary); }
+
+        .faq-list { max-width: 750px; margin: 0 auto; }
+
+        .faq-item { border-bottom: 1px solid var(--border-card); }
+
+        .faq-question {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 24px 0;
+            background: none;
+            border: none;
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            font-size: 17px;
+            font-weight: 600;
+            cursor: pointer;
+            text-align: left;
+            transition: var(--transition);
+        }
+
+        .faq-question:hover { color: var(--accent-cyan); }
+
+        .faq-question .faq-icon {
+            font-size: 24px;
+            transition: transform 0.3s ease;
+            color: var(--accent-cyan);
+            flex-shrink: 0;
+            margin-left: 16px;
+        }
+
+        .faq-item.active .faq-question .faq-icon { transform: rotate(45deg); }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease, padding 0.4s ease;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 300px;
+            padding-bottom: 24px;
+        }
+
+        .faq-answer p {
+            font-size: 15px;
+            color: var(--text-secondary);
+            line-height: 1.7;
+        }
+
+        /* ============================================
+           CTA SECTION
+           ============================================ */
+        .cta-section { position: relative; overflow: hidden; }
+
+        .cta-card {
+            max-width: 750px;
+            margin: 0 auto;
+            background: rgba(27, 58, 107, 0.1);
+            border: 1px solid rgba(0, 210, 255, 0.2);
+            border-radius: 24px;
+            padding: 64px 48px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-card::before {
+            content: '';
+            position: absolute;
+            top: -50%; left: -50%;
+            width: 200%; height: 200%;
+            background: radial-gradient(circle at center, rgba(0, 210, 255, 0.06), transparent 60%);
+            pointer-events: none;
+        }
+
+        .cta-card .section-title { position: relative; z-index: 1; }
+
+        .cta-card .section-subtitle {
+            position: relative;
+            z-index: 1;
+            margin: 0 auto 40px;
+        }
+
+        .cta-form { position: relative; z-index: 1; max-width: 500px; margin: 0 auto; }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin-bottom: 16px;
+        }
+
+        .form-group { position: relative; }
+        .form-group.full-width { grid-column: 1 / -1; }
+
+        .form-input {
+            width: 100%;
+            padding: 16px 20px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--border-card);
+            border-radius: var(--radius-sm);
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            font-size: 15px;
+            transition: var(--transition);
+            outline: none;
+        }
+
+        .form-input::placeholder { color: var(--text-muted); }
+
+        .form-input:focus {
+            border-color: var(--accent-cyan);
+            box-shadow: 0 0 0 3px rgba(0, 210, 255, 0.15);
+        }
+
+        .form-select {
+            width: 100%;
+            padding: 16px 20px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--border-card);
+            border-radius: var(--radius-sm);
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            font-size: 15px;
+            transition: var(--transition);
+            outline: none;
+            -webkit-appearance: none;
+            appearance: none;
+            cursor: pointer;
+        }
+
+        .form-select option {
+            background: var(--bg-secondary);
+            color: var(--text-primary);
+        }
+
+        .form-submit { width: 100%; margin-top: 8px; }
+
+        .form-trust {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 24px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        .form-trust span {
+            font-size: 13px;
+            color: var(--text-muted);
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .form-success { display: none; text-align: center; padding: 40px; }
+        .form-success.show { display: block; }
+        .form-success .success-icon { font-size: 64px; margin-bottom: 16px; }
+        .form-success h3 { font-family: var(--font-heading); font-size: 24px; margin-bottom: 8px; }
+        .form-success p { color: var(--text-secondary); }
+
+        /* ============================================
+           FOOTER
+           ============================================ */
+        .footer {
+            padding: 64px 0 32px;
+            border-top: 1px solid var(--border-card);
+        }
+
+        .footer-main {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 48px;
+            margin-bottom: 48px;
+        }
+
+        .footer-brand .navbar-logo { margin-bottom: 16px; }
+
+        .footer-brand p {
+            font-size: 14px;
+            color: var(--text-muted);
+            line-height: 1.7;
+            max-width: 300px;
+        }
+
+        .footer-col h4 {
+            font-family: var(--font-heading);
+            font-size: 14px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--text-secondary);
+            margin-bottom: 20px;
+        }
+
+        .footer-col ul { list-style: none; }
+        .footer-col ul li { margin-bottom: 12px; }
+
+        .footer-col ul li a {
+            font-size: 14px;
+            color: var(--text-muted);
+            transition: var(--transition);
+        }
+
+        .footer-col ul li a:hover { color: var(--accent-cyan); }
+
+        .footer-bottom {
+            padding-top: 32px;
+            border-top: 1px solid var(--border-card);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .footer-bottom p { font-size: 13px; color: var(--text-muted); }
+        .footer-bottom a { color: var(--accent-cyan); }
+
+        /* ============================================
+           ANIMATIONS
+           ============================================ */
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.5; transform: scale(1.5); }
+        }
+
+        @keyframes countUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ============================================
+           RESPONSIVE
+           ============================================ */
+        @media (max-width: 1024px) {
+            .pricing-grid {
+                grid-template-columns: 1fr;
+                max-width: 450px;
+                margin: 0 auto;
+            }
+            .pricing-card.featured { transform: scale(1); }
+            .footer-main { grid-template-columns: 1fr 1fr; }
+            .roi-highlight { grid-template-columns: repeat(2, 1fr); }
+            .ref-grid { grid-template-columns: 1fr; max-width: 500px; margin: 0 auto 48px; }
+        }
+
+        @media (max-width: 768px) {
+            .section { padding: 72px 0; }
+            .navbar-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0; right: 0;
+                background: rgba(10, 10, 15, 0.95);
+                backdrop-filter: blur(20px);
+                flex-direction: column;
+                padding: 24px;
+                border-bottom: 1px solid var(--border-card);
+            }
+            .navbar-links.active { display: flex; }
+            .navbar-cta { display: none; }
+            .mobile-toggle { display: flex; }
+            .problems-grid { grid-template-columns: 1fr; }
+            .features-grid { grid-template-columns: 1fr; }
+            .stats-grid { grid-template-columns: repeat(2, 1fr); }
+            .hero-stats { flex-direction: column; gap: 12px; }
+            .hero-cta { flex-direction: column; }
+            .hero-cta .btn { width: 100%; }
+            .hero-kpis { grid-template-columns: 1fr; max-width: 280px; }
+            .before-after { grid-template-columns: 1fr; }
+            .roi-grid { grid-template-columns: 1fr; }
+            .comparison-table { font-size: 13px; }
+            .comparison-table th, .comparison-table td { padding: 12px 10px; }
+            .form-grid { grid-template-columns: 1fr; }
+            .cta-card { padding: 40px 24px; }
+            .footer-main { grid-template-columns: 1fr; gap: 32px; }
+            .footer-bottom { flex-direction: column; text-align: center; }
+            .table-wrapper { overflow-x: auto; }
+            .timeline { flex-direction: column; align-items: flex-start; gap: 24px; }
+            .timeline::before { display: none; }
+            .timeline-step { flex-direction: row; width: 100%; text-align: left; gap: 16px; }
+            .roi-highlight { grid-template-columns: 1fr; max-width: 300px; margin: 0 auto; }
+            .case-results { grid-template-columns: 1fr; }
+        }
+
+        @media (max-width: 480px) {
+            .container { padding: 0 16px; }
+            .stats-grid { grid-template-columns: 1fr; }
+            .stat-card { padding: 24px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Background Grid -->
+    <div class="bg-grid"></div>
+
+    <!-- ============================================
+         NAVBAR
+         ============================================ -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#" class="navbar-logo">
+                <span class="navbar-logo-main">
+                    <span class="gradient-text">Vocalis AI</span> SaaS B2B
+                </span>
+                <span class="navbar-logo-sub">www.vocalis.pro</span>
+            </a>
+
+            <ul class="navbar-links" id="navLinks">
+                <li><a href="#constat">Pain Points</a></li>
+                <li><a href="#inbound">Inbound</a></li>
+                <li><a href="#outbound">Outbound</a></li>
+                <li><a href="#preuves">Preuves</a></li>
+                <li><a href="#roi">ROI</a></li>
+                <li><a href="#tarifs">Tarifs</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+
+            <div class="navbar-cta">
+                <a href="#contact" class="btn btn-primary">Demo Gratuite</a>
+            </div>
+
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ============================================
+         HERO
+         ============================================ -->
+    <section class="hero section">
+        <div class="glow-orb glow-orb-blue"></div>
+        <div class="glow-orb glow-orb-cyan"></div>
+
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="pulse-dot"></span>
+                    Solution IA Vocale pour le SaaS B2B
+                </div>
+
+                <h1>
+                    Vocalis AI pour le<br>
+                    <span class="gradient-text">SaaS B2B</span>
+                </h1>
+
+                <p class="hero-description">
+                    Convertissez +25% de vos trials en clients payants grace a l'IA vocale.
+                    Qualification BANT automatique, activation des trials inactifs, upsell sur la base installee
+                    &mdash; pendant que vos AEs se concentrent sur le closing.
+                </p>
+
+                <div class="hero-cta">
+                    <a href="#contact" class="btn btn-primary btn-large">Demander une Demo</a>
+                    <a href="#inbound" class="btn btn-secondary btn-large">Voir les Use Cases</a>
+                </div>
+
+                <div class="hero-kpis">
+                    <div class="hero-kpi">
+                        <div class="hero-kpi-number gradient-text">+25%</div>
+                        <div class="hero-kpi-label">Conversion trial&rarr;paid</div>
+                    </div>
+                    <div class="hero-kpi">
+                        <div class="hero-kpi-number gradient-text">8x ROI</div>
+                        <div class="hero-kpi-label">Retour sur investissement</div>
+                    </div>
+                    <div class="hero-kpi">
+                        <div class="hero-kpi-number gradient-text">2 mois</div>
+                        <div class="hero-kpi-label">Resultats mesurables</div>
+                    </div>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <span class="check">&#10003;</span> Integration CRM native
+                    </div>
+                    <div class="hero-stat">
+                        <span class="check">&#10003;</span> Qualification BANT automatique
+                    </div>
+                    <div class="hero-stat">
+                        <span class="check">&#10003;</span> Conforme RGPD
+                    </div>
+                </div>
+
+                <p class="hero-trust">
+                    Solution deployee par <strong>Vocalis AI</strong> &mdash; vocalis.pro
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         PAIN POINTS
+         ============================================ -->
+    <section class="section problems" id="constat">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">01 &mdash; Pain Points</span>
+                <h2 class="section-title">
+                    Les 6 Freins a la Croissance<br>
+                    de votre <span class="gradient-text-warm">SaaS B2B</span>
+                </h2>
+                <p class="section-subtitle">
+                    Le SaaS B2B fait face a des defis structurels qui plombent la conversion, le retention et la rentabilite de l'acquisition.
+                </p>
+            </div>
+
+            <div class="problems-grid">
+                <div class="glass-card problem-card reveal">
+                    <div class="icon">&#128200;</div>
+                    <h3>Taux Trial&rarr;Paid : 2-5%</h3>
+                    <p>La grande majorite des utilisateurs en trial ne convertissent jamais. Ils s'inscrivent, testent 10 minutes et disparaissent sans contact humain.</p>
+                </div>
+
+                <div class="glass-card problem-card reveal">
+                    <div class="icon">&#9200;</div>
+                    <h3>Leads MQL Non Contactes</h3>
+                    <p>Vos MQL attendent 24-48h avant un premier contact. A ce stade, le prospect a deja teste 3 concurrents et choisi ailleurs.</p>
+                </div>
+
+                <div class="glass-card problem-card reveal">
+                    <div class="icon">&#128184;</div>
+                    <h3>SDRs Couteux : 60-80K&#8364;/an</h3>
+                    <p>Un SDR coute entre 60 et 80K&#8364; charges pour 40-60 appels/jour. Le cout d'acquisition explose sans garantie de resultats.</p>
+                </div>
+
+                <div class="glass-card problem-card reveal">
+                    <div class="icon">&#128260;</div>
+                    <h3>Churn Eleve par Manque de Suivi</h3>
+                    <p>5 a 7% de churn mensuel en moyenne. Les clients partent silencieusement par manque de suivi proactif et d'onboarding complet.</p>
+                </div>
+
+                <div class="glass-card problem-card reveal">
+                    <div class="icon">&#128679;</div>
+                    <h3>Onboarding Incomplet</h3>
+                    <p>60% des utilisateurs n'atteignent jamais le "Aha moment". Sans accompagnement vocal proactif, l'adoption reste superficielle.</p>
+                </div>
+
+                <div class="glass-card problem-card reveal">
+                    <div class="icon">&#128296;</div>
+                    <h3>Data Silos Marketing / Sales</h3>
+                    <p>Marketing genere des MQL que Sales ne traite pas a temps. Les donnees sont eclatees entre HubSpot, Salesforce, Intercom et Slack.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         APPELS ENTRANTS (INBOUND)
+         ============================================ -->
+    <section class="section" id="inbound">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">02 &mdash; Appels Entrants</span>
+                <h2 class="section-title">
+                    Inbound : Chaque Prospect<br>
+                    Traite en <span class="gradient-text">&lt;30 Secondes</span>
+                </h2>
+                <p class="section-subtitle">
+                    Vocalis AI repond instantanement a chaque prospect qui demande une demo, qualifie son besoin et le route vers le bon AE.
+                </p>
+            </div>
+
+            <div class="features-grid">
+                <div class="glass-card feature-card reveal">
+                    <div class="icon-wrapper">&#128222;</div>
+                    <h3>Accueil Demo 24/7</h3>
+                    <p>Chaque prospect qui demande une demo est accueilli instantanement, meme a 23h ou le weekend. Zero appel manque, zero opportunite perdue.</p>
+                </div>
+
+                <div class="glass-card feature-card reveal">
+                    <div class="icon-wrapper">&#127919;</div>
+                    <h3>Qualification BANT Automatique</h3>
+                    <p>L'IA qualifie chaque prospect selon Budget, Authority, Need et Timeline. Seuls les SQL arrivent a vos AEs, avec un scoring precis.</p>
+                </div>
+
+                <div class="glass-card feature-card reveal">
+                    <div class="icon-wrapper">&#128197;</div>
+                    <h3>Prise de RDV Demo avec l'AE</h3>
+                    <p>L'IA consulte les agendas de vos AEs en temps reel et fixe le RDV demo directement pendant l'appel. Confirmation email + calendrier.</p>
+                </div>
+
+                <div class="glass-card feature-card reveal">
+                    <div class="icon-wrapper">&#128640;</div>
+                    <h3>Support Onboarding Vocal</h3>
+                    <p>Les nouveaux utilisateurs recoivent un appel d'accompagnement pour les guider vers le "Aha moment". Activation multipliee par 3.</p>
+                </div>
+
+                <div class="glass-card feature-card reveal">
+                    <div class="icon-wrapper">&#128176;</div>
+                    <h3>Gestion Pricing & Features</h3>
+                    <p>L'IA repond aux questions sur les plans, les fonctionnalites et les tarifs. Elle detecte les signaux d'achat et escalade vers le closing.</p>
+                </div>
+
+                <div class="glass-card feature-card reveal">
+                    <div class="icon-wrapper">&#128279;</div>
+                    <h3>Routing Intelligent par Segment</h3>
+                    <p>SMB, Mid-Market ou Enterprise : l'IA identifie le segment et route vers l'AE adapte. Chaque prospect parle au bon interlocuteur.</p>
+                </div>
+            </div>
+
+            <!-- Case Study Inbound -->
+            <div class="case-study-block reveal" style="margin-top: 64px;">
+                <div class="glass-card case-study-card">
+                    <h3>&#128640; SaaS CloudMetrics Paris &mdash; Inbound</h3>
+                    <div class="case-results">
+                        <div class="case-result">
+                            <div class="case-result-value">100%</div>
+                            <div class="case-result-label">Demandes traitees</div>
+                        </div>
+                        <div class="case-result">
+                            <div class="case-result-value">&lt;30s</div>
+                            <div class="case-result-label">Temps de reponse</div>
+                        </div>
+                        <div class="case-result">
+                            <div class="case-result-value">35%</div>
+                            <div class="case-result-label">Taux demo&rarr;close</div>
+                        </div>
+                    </div>
+                    <p>100% des demandes de demo traitees en moins de 30 secondes. Le taux de conversion demo-to-close est passe de 22% a 35% grace a la qualification BANT systematique et au routing intelligent vers le bon AE.</p>
+                    <div class="case-source">
+                        <strong>Source :</strong> Gartner SaaS Benchmark 2024 &mdash; les prospects contactes dans les 5 minutes convertissent 9x plus.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         APPELS SORTANTS (OUTBOUND)
+         ============================================ -->
+    <section class="section" id="outbound" style="background: var(--bg-secondary);">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">03 &mdash; Appels Sortants</span>
+                <h2 class="section-title">
+                    Outbound : Activez vos Trials,<br>
+                    Qualifiez vos <span class="gradient-text">MQL en SQL</span>
+                </h2>
+                <p class="section-subtitle">
+                    Vocalis AI contacte proactivement vos trials inactifs, qualifie vos MQL et relance votre base installee pour l'upsell.
+                </p>
+            </div>
+
+            <div class="features-grid">
+                <div class="glass-card feature-card reveal">
+                    <div class="icon-wrapper">&#128276;</div>
+                    <h3>Activation Trials J+1, J+3, J+7</h3>
+                    <p>L'IA appelle chaque trial inactif a J+1, J+3 et J+7 pour l'accompagner, lever les blocages et le guider vers l'activation complete.</p>
+                </div>
+
+                <div class="glass-card feature-card reveal">
+                    <div class="icon-wrapper">&#127919;</div>
+                    <h3>Qualification MQL &rarr; SQL</h3>
+                    <p>Chaque MQL est contacte par l'IA pour etre qualifie en SQL. Score BANT automatique, notes detaillees dans le CRM, handoff vers l'AE.</p>
+                </div>
+
+                <div class="glass-card feature-card reveal">
+                    <div class="icon-wrapper">&#128200;</div>
+                    <h3>Campagne Upsell Base Installee</h3>
+                    <p>L'IA contacte vos clients existants pour presenter les nouvelles features, plans superieurs et add-ons. Revenue expansion automatisee.</p>
+                </div>
+
+                <div class="glass-card feature-card reveal">
+                    <div class="icon-wrapper">&#128260;</div>
+                    <h3>Win-Back Churned Customers</h3>
+                    <p>Relance automatique des clients churnes avec une offre personnalisee. L'IA comprend la raison du depart et adapte son pitch en consequence.</p>
+                </div>
+
+                <div class="glass-card feature-card reveal">
+                    <div class="icon-wrapper">&#128197;</div>
+                    <h3>Confirmation Demos Anti No-Show</h3>
+                    <p>Appel de confirmation automatique 24h et 1h avant chaque demo programmee. Taux de no-show divise par 3.</p>
+                </div>
+
+                <div class="glass-card feature-card reveal">
+                    <div class="icon-wrapper">&#128172;</div>
+                    <h3>Nurturing Vocal Long-Cycle</h3>
+                    <p>Pour les prospects Enterprise avec des cycles de 3-6 mois, l'IA maintient le contact avec des appels de nurturing reguliers et pertinents.</p>
+                </div>
+            </div>
+
+            <!-- Case Study Outbound -->
+            <div class="case-study-block reveal" style="margin-top: 64px;">
+                <div class="glass-card case-study-card">
+                    <h3>&#128200; SaaS DataFlow Lyon &mdash; Outbound</h3>
+                    <div class="case-results">
+                        <div class="case-result">
+                            <div class="case-result-value">12%</div>
+                            <div class="case-result-label">Trial&rarr;Paid (vs 3%)</div>
+                        </div>
+                        <div class="case-result">
+                            <div class="case-result-value">200/jour</div>
+                            <div class="case-result-label">Appels sortants</div>
+                        </div>
+                        <div class="case-result">
+                            <div class="case-result-value">8 demos/j</div>
+                            <div class="case-result-label">Demos qualifiees</div>
+                        </div>
+                    </div>
+                    <p>Le taux de trial&rarr;paid est passe de 3% a 12% grace aux appels d'activation automatiques a J+1, J+3, J+7. 200 appels sortants par jour, 8 demos qualifiees generees quotidiennement.</p>
+                    <div class="case-source">
+                        <strong>Source :</strong> OpenView SaaS Benchmarks 2024 &mdash; les SaaS avec outbound vocal ont un CAC 40% inferieur.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         PREUVES SOURCEES
+         ============================================ -->
+    <section class="section" id="preuves">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">04 &mdash; Preuves Sourcees</span>
+                <h2 class="section-title">
+                    Les Chiffres qui<br>
+                    <span class="gradient-text">Parlent d'Eux-Memes</span>
+                </h2>
+                <p class="section-subtitle">
+                    4 statistiques cles du SaaS B2B qui demontrent l'impact de l'IA vocale sur la conversion et la retention.
+                </p>
+            </div>
+
+            <div class="ref-grid reveal">
+                <!-- Stat 1 -->
+                <div class="glass-card ref-card">
+                    <div class="ref-source">
+                        <div class="ref-logo" style="background: linear-gradient(135deg, #2D6A4F, #52B788);">OV</div>
+                        <div>
+                            <div class="ref-source-name">OpenView 2024</div>
+                            <div class="ref-source-type">SaaS Benchmarks</div>
+                        </div>
+                    </div>
+                    <div class="ref-stat">3% &rarr; 15%</div>
+                    <div class="ref-stat-label">Le taux moyen de conversion trial&rarr;paid est de 3%, l'IA le porte a 10-15%</div>
+                    <p class="ref-detail">La plupart des SaaS B2B convertissent moins de 3% de leurs trials. L'activation vocale proactive multiplie ce taux par <strong>3 a 5x</strong> en engageant les utilisateurs aux moments cles.</p>
+                </div>
+
+                <!-- Stat 2 -->
+                <div class="glass-card ref-card">
+                    <div class="ref-source">
+                        <div class="ref-logo" style="background: linear-gradient(135deg, #003D6B, #0077B6);">BG</div>
+                        <div>
+                            <div class="ref-source-name">Bridge Group 2024</div>
+                            <div class="ref-source-type">SDR Metrics Report</div>
+                        </div>
+                    </div>
+                    <div class="ref-stat">70K&#8364;</div>
+                    <div class="ref-stat-label">Le cout d'un SDR est de 70K&#8364;/an pour 40-60 appels/jour</div>
+                    <p class="ref-detail">Un SDR humain coute en moyenne 70K&#8364; charges pour realiser 40-60 appels par jour. Vocalis AI realise <strong>200+ appels/jour pour une fraction du cout</strong>.</p>
+                </div>
+
+                <!-- Stat 3 -->
+                <div class="glass-card ref-card">
+                    <div class="ref-source">
+                        <div class="ref-logo">IS</div>
+                        <div>
+                            <div class="ref-source-name">InsideSales.com</div>
+                            <div class="ref-source-type">Lead Response Study</div>
+                        </div>
+                    </div>
+                    <div class="ref-stat">9x</div>
+                    <div class="ref-stat-label">Les leads contactes dans les 5 min convertissent 9x plus</div>
+                    <p class="ref-detail">La speed-to-lead est le facteur #1 de conversion SaaS. Les prospects contactes en <strong>moins de 5 minutes</strong> ont 9x plus de chances de convertir qu'apres 30 minutes.</p>
+                </div>
+
+                <!-- Stat 4 -->
+                <div class="glass-card ref-card">
+                    <div class="ref-source">
+                        <div class="ref-logo" style="background: linear-gradient(135deg, #7B2CBF, #C77DFF);">CZ</div>
+                        <div>
+                            <div class="ref-source-name">ChurnZero 2024</div>
+                            <div class="ref-source-type">Churn Report</div>
+                        </div>
+                    </div>
+                    <div class="ref-stat">2-3%</div>
+                    <div class="ref-stat-label">Le churn SaaS B2B moyen de 5-7% mensuel reduit a 2-3% avec suivi vocal</div>
+                    <p class="ref-detail">Le churn moyen en SaaS B2B est de 5-7% par mois. Le suivi vocal proactif (onboarding, check-ins, win-back) le reduit a <strong>2-3% mensuel</strong>, soit une retention doublee.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         COMPARISON TABLE
+         ============================================ -->
+    <section class="section comparison" id="comparaison">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">05 &mdash; Comparaison</span>
+                <h2 class="section-title">
+                    SDR Humain vs <span class="gradient-text">Vocalis AI</span>
+                </h2>
+            </div>
+
+            <div class="table-wrapper reveal">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Critere</th>
+                            <th>SDR Humain</th>
+                            <th>Vocalis AI SaaS</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Disponibilite</td>
+                            <td>9h-18h, jours ouvres</td>
+                            <td>24h/24, 7j/7, 365j/an</td>
+                        </tr>
+                        <tr>
+                            <td>Appels / jour</td>
+                            <td>40-60 appels</td>
+                            <td>200+ appels</td>
+                        </tr>
+                        <tr>
+                            <td>Cout annuel</td>
+                            <td>60-80K&#8364; (charges)</td>
+                            <td>13 680&#8364; (setup + 12 mois)</td>
+                        </tr>
+                        <tr>
+                            <td>Speed-to-lead</td>
+                            <td>2-24 heures</td>
+                            <td>&lt;30 secondes</td>
+                        </tr>
+                        <tr>
+                            <td>Qualification</td>
+                            <td>Variable, subjectif</td>
+                            <td>BANT systematique, scoring IA</td>
+                        </tr>
+                        <tr>
+                            <td>Scalabilite</td>
+                            <td>Recrutement + 3 mois de ramp</td>
+                            <td>Instantanee, illimitee</td>
+                        </tr>
+                        <tr>
+                            <td>CRM Sync</td>
+                            <td>Notes manuelles, partielles</td>
+                            <td>Automatique, exhaustif, temps reel</td>
+                        </tr>
+                        <tr>
+                            <td>Multilingue</td>
+                            <td>Selon profil du SDR</td>
+                            <td>FR, EN, DE, ES natif</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         ROI
+         ============================================ -->
+    <section class="section roi-section" id="roi">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">06 &mdash; Retour sur Investissement</span>
+                <h2 class="section-title">
+                    Votre ROI en <span class="gradient-text">Chiffres</span>
+                </h2>
+                <p class="section-subtitle">
+                    Comparaison sur 12 mois. Base : SaaS B2B avec 500 trials/mois et 200 MQL/mois. ARPU : 200&#8364;/mois.
+                </p>
+            </div>
+
+            <div class="roi-grid reveal">
+                <div class="roi-card before">
+                    <h3>&#10060; Avant &mdash; Equipe SDR Classique</h3>
+                    <div class="roi-line">
+                        <span class="roi-line-label">2 SDRs (charges)</span>
+                        <span class="roi-line-value">140 000&#8364;/an</span>
+                    </div>
+                    <div class="roi-line">
+                        <span class="roi-line-label">Conversion trial&rarr;paid</span>
+                        <span class="roi-line-value">3%</span>
+                    </div>
+                    <div class="roi-line">
+                        <span class="roi-line-label">Clients convertis / an</span>
+                        <span class="roi-line-value">180</span>
+                    </div>
+                    <div class="roi-line">
+                        <span class="roi-line-label">ARR genere</span>
+                        <span class="roi-line-value">432 000&#8364;</span>
+                    </div>
+                    <div class="roi-line">
+                        <span class="roi-line-label">Churn mensuel</span>
+                        <span class="roi-line-value" style="color: var(--accent-red);">6%</span>
+                    </div>
+                    <div class="roi-line">
+                        <span class="roi-line-label">CAC moyen</span>
+                        <span class="roi-line-value" style="color: var(--accent-red);">778&#8364;</span>
+                    </div>
+                </div>
+
+                <div class="roi-card after">
+                    <h3>&#9989; Avec Vocalis AI</h3>
+                    <div class="roi-line">
+                        <span class="roi-line-label">Setup (amorti 12 mois)</span>
+                        <span class="roi-line-value">250&#8364;/mois</span>
+                    </div>
+                    <div class="roi-line">
+                        <span class="roi-line-label">Management mensuel</span>
+                        <span class="roi-line-value">890&#8364;/mois</span>
+                    </div>
+                    <div class="roi-line">
+                        <span class="roi-line-label">Total sur 12 mois</span>
+                        <span class="roi-line-value">13 680&#8364;</span>
+                    </div>
+                    <div class="roi-line">
+                        <span class="roi-line-label">Conversion trial&rarr;paid</span>
+                        <span class="roi-line-value" style="color: var(--accent-green);">12%</span>
+                    </div>
+                    <div class="roi-line">
+                        <span class="roi-line-label">Clients convertis / an</span>
+                        <span class="roi-line-value" style="color: var(--accent-green);">720</span>
+                    </div>
+                    <div class="roi-line">
+                        <span class="roi-line-label">ARR genere</span>
+                        <span class="roi-line-value" style="color: var(--accent-green);">1 728 000&#8364;</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="roi-highlight reveal">
+                <div class="roi-highlight-card">
+                    <div class="roi-highlight-number gradient-text">13 680&#8364;</div>
+                    <div class="roi-highlight-label">Investissement total<br>an 1 (setup + mgmt)</div>
+                </div>
+                <div class="roi-highlight-card">
+                    <div class="roi-highlight-number" style="color: var(--accent-red);">140 000&#8364;</div>
+                    <div class="roi-highlight-label">Cout annuel<br>equipe SDR actuelle</div>
+                </div>
+                <div class="roi-highlight-card">
+                    <div class="roi-highlight-number" style="color: var(--accent-green);">+540</div>
+                    <div class="roi-highlight-label">Clients supplementaires<br>convertis / an</div>
+                </div>
+                <div class="roi-highlight-card">
+                    <div class="roi-highlight-number" style="color: var(--accent-green);">8x</div>
+                    <div class="roi-highlight-label">Retour sur<br>investissement</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         PRICING / INVESTISSEMENT
+         ============================================ -->
+    <section class="section" id="tarifs">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">07 &mdash; Investissement</span>
+                <h2 class="section-title">
+                    Une Tarification <span class="gradient-text">Simple et Transparente</span>
+                </h2>
+                <p class="section-subtitle">
+                    Setup unique + management mensuel tout inclus. Operationnel en 7 jours.
+                </p>
+            </div>
+
+            <div class="pricing-grid reveal">
+                <!-- Setup -->
+                <div class="glass-card pricing-card">
+                    <div class="plan-name">SETUP</div>
+                    <div class="plan-price gradient-text">3 000&#8364;</div>
+                    <div class="plan-period">HT &middot; paiement unique</div>
+                    <ul class="plan-features">
+                        <li><span class="check-icon">&#10003;</span> Agent vocal configure sur mesure</li>
+                        <li><span class="check-icon">&#10003;</span> Scenarios SaaS parametres (inbound + outbound)</li>
+                        <li><span class="check-icon">&#10003;</span> Integration CRM (HubSpot, Salesforce, Pipedrive)</li>
+                        <li><span class="check-icon">&#10003;</span> Sequences d'activation & qualification redigees</li>
+                        <li><span class="check-icon">&#10003;</span> Dashboard personnalise</li>
+                        <li><span class="check-icon">&#10003;</span> Formation equipe incluse</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-secondary">Configuration en 7 jours</a>
+                </div>
+
+                <!-- Management -->
+                <div class="glass-card pricing-card featured">
+                    <div class="plan-name">MANAGEMENT MENSUEL</div>
+                    <div class="plan-price gradient-text">890&#8364;</div>
+                    <div class="plan-period">HT / mois &middot; tout inclus</div>
+                    <ul class="plan-features">
+                        <li><span class="check-icon">&#10003;</span> Appels entrants & sortants illimites</li>
+                        <li><span class="check-icon">&#10003;</span> Activation trials + qualification MQL</li>
+                        <li><span class="check-icon">&#10003;</span> Campagnes upsell & win-back</li>
+                        <li><span class="check-icon">&#10003;</span> Optimisation continue IA</li>
+                        <li><span class="check-icon">&#10003;</span> Rapport de performance mensuel</li>
+                        <li><span class="check-icon">&#10003;</span> Support prioritaire reactif</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary">Demarrer Maintenant</a>
+                </div>
+            </div>
+
+            <p class="pricing-note reveal">
+                <strong>Engagement : 3 mois minimum</strong> &mdash; Libre apres 3 mois &middot; Vos donnees vous appartiennent &middot; Conformite RGPD assuree
+            </p>
+
+            <!-- Timeline Deploiement -->
+            <div style="margin-top: 80px;">
+                <h3 class="section-title reveal" style="text-align: center; font-size: 28px; margin-bottom: 48px;">
+                    Operationnel en <span class="gradient-text">7 Jours</span>
+                </h3>
+
+                <div class="timeline reveal">
+                    <div class="timeline-step">
+                        <div class="timeline-dot">1</div>
+                        <div class="timeline-day">J+1</div>
+                        <div class="timeline-label">Signature &<br>paiement setup</div>
+                    </div>
+                    <div class="timeline-step">
+                        <div class="timeline-dot">2</div>
+                        <div class="timeline-day">J+2</div>
+                        <div class="timeline-label">Briefing CRM<br>& scenarios SaaS</div>
+                    </div>
+                    <div class="timeline-step">
+                        <div class="timeline-dot">3</div>
+                        <div class="timeline-day">J+4</div>
+                        <div class="timeline-label">Configuration<br>& parametrage IA</div>
+                    </div>
+                    <div class="timeline-step">
+                        <div class="timeline-dot">4</div>
+                        <div class="timeline-day">J+6</div>
+                        <div class="timeline-label">Tests &<br>validation</div>
+                    </div>
+                    <div class="timeline-step">
+                        <div class="timeline-dot done">&#10003;</div>
+                        <div class="timeline-day" style="color: var(--accent-green);">J+7</div>
+                        <div class="timeline-label">Go Live !<br>Premiers appels</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         FAQ
+         ============================================ -->
+    <section class="section faq" id="faq">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">08 &mdash; FAQ</span>
+                <h2 class="section-title">
+                    Questions <span class="gradient-text">Frequentes</span>
+                </h2>
+            </div>
+
+            <div class="faq-list reveal">
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        L'IA peut-elle vraiment qualifier un prospect SaaS B2B ?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Oui. L'IA utilise un framework BANT (Budget, Authority, Need, Timeline) pour qualifier chaque prospect. Elle pose les bonnes questions, collecte les reponses structurees et attribue un score de qualification avant de transmettre le prospect a votre AE avec un briefing complet dans le CRM.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        Comment l'IA s'integre-t-elle a mon CRM et mes outils SaaS ?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Vocalis dispose de connecteurs natifs pour HubSpot, Salesforce, Pipedrive, et les principaux outils SaaS (Intercom, Calendly, Slack). Chaque appel est automatiquement logue dans le CRM avec les notes de qualification, le scoring et le prochain step. API REST ouverte pour vos outils internes.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        Quel est l'impact sur mes SDRs actuels ?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Vocalis ne remplace pas vos SDRs, elle les augmente. L'IA prend en charge les taches repetitives (activation trials, qualification initiale, confirmation demos) et vos SDRs se concentrent sur les prospects high-value et les conversations complexes. Resultat : plus de pipeline, moins de burn-out.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        L'IA fonctionne-t-elle pour les cycles de vente longs (Enterprise) ?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Absolument. Pour les cycles Enterprise de 3-6 mois, l'IA maintient le contact via des sequences de nurturing vocal personnalisees. Elle partage du contenu pertinent, relance aux moments cles et alerte votre AE quand le prospect montre des signaux d'achat.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        Quels resultats puis-je attendre et en combien de temps ?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Les premiers resultats sont visibles des les 2 premieres semaines : 100% des inbound traites, speed-to-lead &lt;30s, premieres demos qualifiees. Apres 2 mois, nos clients constatent en moyenne +25% de conversion trial&rarr;paid et un CAC en baisse de 40%. Le ROI complet est atteint en 2-3 mois.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        Qu'en est-il de la confidentialite des donnees ?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Donnees hebergees en Europe, chiffrement AES-256, conformite RGPD. Aucune donnee n'est utilisee pour entrainer des modeles tiers. Vos donnees vous appartiennent integralement. Audit de securite disponible sur demande.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         CTA / CONTACT
+         ============================================ -->
+    <section class="section cta-section" id="contact">
+        <div class="container">
+            <div class="cta-card reveal">
+                <h2 class="section-title">
+                    Pret a Scaler votre<br>
+                    <span class="gradient-text">SaaS B2B</span> ?
+                </h2>
+                <p class="section-subtitle">
+                    Demandez votre demo gratuite et decouvrez combien de trials supplementaires Vocalis peut convertir pour votre SaaS.
+                </p>
+
+                <div class="cta-form" id="ctaForm">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <input type="text" class="form-input" placeholder="Prenom" required id="firstName">
+                        </div>
+                        <div class="form-group">
+                            <input type="text" class="form-input" placeholder="Nom" required id="lastName">
+                        </div>
+                        <div class="form-group">
+                            <input type="email" class="form-input" placeholder="Email professionnel" required id="email">
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" class="form-input" placeholder="Telephone" id="phone">
+                        </div>
+                        <div class="form-group full-width">
+                            <input type="text" class="form-input" placeholder="Nom du SaaS / URL" id="saasName">
+                        </div>
+                        <div class="form-group full-width">
+                            <select class="form-select" id="volume">
+                                <option value="" disabled selected>Nombre de trials / mois</option>
+                                <option value="0-100">Moins de 100</option>
+                                <option value="100-500">100 - 500</option>
+                                <option value="500-2000">500 - 2 000</option>
+                                <option value="2000+">Plus de 2 000</option>
+                            </select>
+                        </div>
+                        <div class="form-group full-width">
+                            <select class="form-select" id="besoin">
+                                <option value="" disabled selected>Besoin principal</option>
+                                <option value="inbound">Inbound : accueil & qualification demos</option>
+                                <option value="outbound">Outbound : activation trials & MQL</option>
+                                <option value="both">Les deux : inbound + outbound</option>
+                                <option value="upsell">Upsell & anti-churn</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-primary btn-large form-submit" onclick="submitForm()">
+                        Demander ma Demo Gratuite
+                    </button>
+
+                    <div class="form-trust">
+                        <span>&#128274; Donnees securisees</span>
+                        <span>&#9201; Reponse sous 24h</span>
+                        <span>&#128176; Sans engagement</span>
+                    </div>
+                </div>
+
+                <div class="form-success" id="formSuccess">
+                    <div class="success-icon">&#10004;&#65039;</div>
+                    <h3>Demande envoyee !</h3>
+                    <p>Notre equipe vous contactera sous 24h pour planifier votre demo personnalisee.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         FOOTER
+         ============================================ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <div class="navbar-logo">
+                        <span class="navbar-logo-main">
+                            <span class="gradient-text">Vocalis AI</span> SaaS B2B
+                        </span>
+                        <span class="navbar-logo-sub">www.vocalis.pro</span>
+                    </div>
+                    <p>L'agent vocal IA qui transforme la conversion SaaS B2B. Plus de trials convertis, moins de churn, un CAC divise par 3.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Solution</h4>
+                    <ul>
+                        <li><a href="#inbound">Appels Entrants</a></li>
+                        <li><a href="#outbound">Appels Sortants</a></li>
+                        <li><a href="#roi">ROI</a></li>
+                        <li><a href="#tarifs">Tarifs</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Ressources</h4>
+                    <ul>
+                        <li><a href="#">Guide Integration CRM</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Etudes de Cas SaaS</a></li>
+                        <li><a href="#">Webinaires</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Mentions Legales</a></li>
+                        <li><a href="#">Politique de Confidentialite</a></li>
+                        <li><a href="#">CGV</a></li>
+                        <li><a href="#">Conformite RGPD</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Vocalis AI &mdash; <a href="https://vocalis.pro" target="_blank">vocalis.pro</a> &middot; VAULT 369 LTD</p>
+                <p>contact@vocalis.pro</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============================================
+         JAVASCRIPT
+         ============================================ -->
+    <script>
+        // Mobile Navigation
+        const mobileToggle = document.getElementById('mobileToggle');
+        const navLinks = document.getElementById('navLinks');
+
+        mobileToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+
+        navLinks.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+            });
+        });
+
+        // Scroll Reveal
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+        revealElements.forEach(el => revealObserver.observe(el));
+
+        // Navbar Scroll Effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 100) {
+                navbar.style.background = 'rgba(10, 10, 15, 0.95)';
+            } else {
+                navbar.style.background = 'rgba(10, 10, 15, 0.8)';
+            }
+        });
+
+        // FAQ Accordion
+        function toggleFaq(button) {
+            const faqItem = button.parentElement;
+            const isActive = faqItem.classList.contains('active');
+            document.querySelectorAll('.faq-item').forEach(item => item.classList.remove('active'));
+            if (!isActive) faqItem.classList.add('active');
+        }
+
+        // Form Submission
+        function submitForm() {
+            const firstName = document.getElementById('firstName').value;
+            const email = document.getElementById('email').value;
+            if (!firstName || !email) {
+                alert('Veuillez remplir au minimum votre prenom et email.');
+                return;
+            }
+            document.getElementById('ctaForm').style.display = 'none';
+            document.getElementById('formSuccess').classList.add('show');
+        }
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
